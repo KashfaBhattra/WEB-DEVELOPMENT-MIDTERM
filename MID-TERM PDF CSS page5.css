@@ -1,0 +1,53 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.title {
+    text-align: center;
+    color: rgb(16, 11, 60);
+    font-size: 24px;
+    margin: 20px 10px;
+}
+
+.pipeline {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin: 20px;
+}
+
+.step {
+    color: rgb(0, 9, 6);
+    padding: 20px;
+    text-align: center;
+    font-size: 20px;
+    border-radius: 10px;
+}
+
+.a { background-color: rgb(246, 130, 130); }
+.b { background-color: rgb(162, 183, 224); }
+.c { background-color: rgb(131, 145, 32); }
+
+.arrow {
+    text-align: center;
+    color: rgb(255, 28, 191);
+    font-size: 16px;
+}
+
+.measure {
+    text-align: center;
+    margin: 20px;
+    padding: 15px;
+    border: 2px solid rgb(128, 0, 122);
+    border-radius: 10px;
+}
+
+/* Large devices: arrange in one row */
+@media (min-width: 900px) {
+    .pipeline {
+        grid-template-columns: 1fr auto 1fr auto 1fr;
+        align-items: center;
+    }
+}
